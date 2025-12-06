@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northeast Elite Snow &amp; Ice</title>
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Wintery colour palette */
+            --primary-color: #1e3a8a;
+            --secondary-color: #0ea5e9;
+            --neutral-color: #f5f5f5;
+            --dark-color: #0f172a;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--neutral-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation bar */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 10px;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: var(--dark-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        nav ul li a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero banner */
+        header {
+            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)),
+                        url('https://images.unsplash.com/photo-1455788214401-b27c893a0291?auto=format&amp;fit=crop&amp;w=1200&amp;q=80')
+                        no-repeat center center/cover;
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #0284c7;
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        /* Service cards layout */
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .service-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            flex: 1 1 300px;
+            max-width: 400px;
+        }
+        .service-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+        .highlight {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+        /* Pricing cards */
+        .pricing-table {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .price-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            flex: 1 1 250px;
+            max-width: 300px;
+            text-align: center;
+        }
+        .price-card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+        /* Footer style */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#areas">Service Areas</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero section -->
+    <header>
+        <h1>Northeast&nbsp;Elite Snow&nbsp;&amp;&nbsp;Ice</h1>
+        <p>High‑end snow removal delivered fast, reliable &amp; damage‑free. Stay clear, safe and ready for winter.</p>
+        <a href="#contact" class="btn">Get Your Quote</a>
+    </header>
+
+    <!-- Services section -->
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Residential Snow Clearing</h3>
+                <p>We keep your driveway, walkways and steps clear. Every visit includes thorough shovelling and ice‑melt application. Choose per‑push, per‑storm or seasonal plans.</p>
+            </div>
+            <div class="service-card">
+                <h3>Commercial Snow Management</h3>
+                <p>Specialising in small to medium lots, storefront sidewalks and ADA ramps. Our responsive crews ensure your business opens on time and stays accessible.</p>
+            </div>
+            <div class="service-card">
+                <h3>Ice Control &amp; Pre‑Treatment</h3>
+                <p>Stay ahead of winter with pre‑storm brine and salt applications. We use blended ice melt to reduce slip hazards and protect surfaces.</p>
+            </div>
+            <div class="service-card">
+                <h3>Premium Add‑Ons</h3>
+                <p>Need priority service within the first three hours after snowfall, or return visits for drifting and re‑freeze? Our VIP packages have you covered.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service areas -->
+    <section id="areas">
+        <h2 class="section-title">Where We Work</h2>
+        <p>We proudly serve a select set of affluent neighbourhoods in Cuyahoga County. By limiting our footprint, we guarantee quick response times and route density.</p>
+        <ul>
+            <li><strong>East Side</strong> – Shaker Heights, Cleveland Heights (Fairmount Blvd, South Woodland Rd, North Park Blvd), Pepper Pike, Moreland Hills, Gates Mills and Hunting Valley along SOM Center Rd, Cedar Rd and Chagrin Blvd.</li>
+            <li><strong>West Side &amp; Lakeshore</strong> – Bay Village, Rocky River, Lakewood and Westlake around Crocker Park and Detroit Rd.</li>
+            <li><strong>Commercial Corridors</strong> – Office plazas and small shopping centres at Crocker Park, Eton Chagrin Blvd, Legacy Village, Beachwood Place, Independence’s Rockside Rd and select Downtown Cleveland lots.</li>
+        </ul>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <h2 class="section-title">Transparent Pricing</h2>
+        <p>Our rates reflect the premium care and professionalism you deserve. We offer per‑push, per‑storm and seasonal contracts.</p>
+        <div class="pricing-table">
+            <div class="price-card">
+                <h3>Residential – Standard</h3>
+                <p class="highlight">$35‑$45 / visit</p>
+                <p>Ideal for short 2‑car driveways and light walkways. Includes one return pass for refreeze.</p>
+            </div>
+            <div class="price-card">
+                <h3>Residential – Large</h3>
+                <p class="highlight">$50‑$65 / visit</p>
+                <p>For larger driveways, corner lots and more walkway clearing. Add VIP priority for +$10.</p>
+            </div>
+            <div class="price-card">
+                <h3>Seasonal Plans</h3>
+                <p class="highlight">$450‑$700 per season</p>
+                <p>Unlimited service November‑March with predictable budgeting. Limited spots ensure rapid response.</p>
+            </div>
+            <div class="price-card">
+                <h3>Commercial Lots</h3>
+                <p class="highlight">$100‑$300 / visit</p>
+                <p>Small to medium parking lots (up to 40 spaces) plus walks and salting. Custom quotes available.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section id="why-us">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <p>Unlike generic plow services, Northeast Elite Snow &amp; Ice is built for clients who value trust, quality and communication. Cleveland averages heavy snowfall each winter, with lake‑effect storms that can paralyse your property. Our boutique model ensures you never get stranded.</p>
+        <ul>
+            <li><strong>Premium Service</strong> – We treat your home or business like our own. Clean edges, careful manoeuvring and damage‑free work every visit.</li>
+            <li><strong>Lightning Response</strong> – Because we only serve high‑density routes in wealthy suburbs, we arrive quickly and clear your property before you need to leave.</li>
+            <li><strong>Clear Communication</strong> – Text alerts before each storm and photo proof after each service mean you always know what’s happening.</li>
+            <li><strong>Transparent Pricing</strong> – No hidden fees. You choose per‑push, per‑storm or seasonal plans to match your risk tolerance.</li>
+            <li><strong>Locally Owned &amp; Insured</strong> – As a family‑run business registered in Ohio, we carry proper liability coverage and adhere to best practices.</li>
+        </ul>
+        <p>Our team studied the market and saw a gap between big plow fleets that ignore small clients and unreliable side‑hustlers. We fill that gap with high‑touch, trustworthy snow management. In affluent suburbs like Gates Mills, Pepper Pike and Hunting Valley, homeowners are more likely to outsource snow removal for convenience. Join them and enjoy peace of mind all winter.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p>Ready to experience stress‑free winters? We accept a limited number of clients each season to maintain our elite standard. Contact us now to reserve your spot.</p>
+        <p><strong>Phone:</strong> 216‑540‑4036</p>
+        <p><strong>Email:</strong> <a href="mailto:northeastelitesnow@gmail.com">northeastelitesnow@gmail.com</a></p>
+        <p><strong>Service Area:</strong> Cuyahoga County, OH</p>
+        <a href="https://calendly.com/northeastelitesnow/30min" class="btn">Schedule a Consultation</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Northeast Elite Snow &amp; Ice. All rights reserved.</p>
+        <p>Built with dedication to our community and the promise of winter safety.</p>
+    </footer>
+</body>
+</html>
